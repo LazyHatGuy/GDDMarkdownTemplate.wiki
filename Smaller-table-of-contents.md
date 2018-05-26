@@ -71,3 +71,11 @@
     5. [Support AI](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#support-ai)
         1. [Player and Collision Detection](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#player-and-collision-detection)
         2. [Pathfinding](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#pathfinding)
+
+9. [Technical](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical)
+    1. [Target Hardware](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#target-hardware)
+    2. [Development Hardware and Software](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#development-hardware-and-software)
+    3. [Development Procedures and Standards](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#development-procedures-and-standards)
+    4. [Game Engine](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#game-engine)
+    5. [Network](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#network)
+    6. [Scripting Language](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#scripting-language)
