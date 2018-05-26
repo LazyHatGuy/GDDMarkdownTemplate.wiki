@@ -14,3 +14,10 @@ Welcome to the GDDMarkdownTemplate wiki!
     7. [Project Scope]()
         1. [Number of locations]()
         2. [Number of levels]()
+        3. [Number of NPC’s]()
+        5. [Number of weapons]()
+4. [Gameplay and  Mechanics]()
+
+    1. [Gameplay]()
+        1. [Game Progression]()
+        2. Mission/challenge Structure	6
