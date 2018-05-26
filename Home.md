@@ -104,3 +104,12 @@ Welcome to the GDDMarkdownTemplate wiki!
     4. [Music](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#music)
     5. [Sound Effects](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#sound-effects)
     6. [Help System](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#help-system)
+
+8. [Artificial Intelligence](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence)
+    1. [Opponent AI](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#opponent-ai)
+    2. [Enemy AI](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#enemy-ai)
+    3. [Non-combat Characters](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#non-combat-characters)
+    4. [Friendly Characters](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#friendly-characters)
+    5. [Support AI](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#support-ai)
+        1. [Player and Collision Detection](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#player-and-collision-detection)
+        2. [Pathfinding](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/8.-Artificial-Intelligence#pathfinding)
