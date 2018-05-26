@@ -16,7 +16,7 @@ Welcome to the GDDMarkdownTemplate wiki!
         2. [Number of levels](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/3.-Game-Overview#number-of-levels)
         3. [Number of NPC’s](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/3.-Game-Overview#number-of-npcs)
         5. [Number of weapons](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/3.-Game-Overview#number-of-weapons)
-4. [Gameplay and  Mechanics]()
+4. [Gameplay and Mechanics]()
 
     1. [Gameplay]()
         1. [Game Progression]()
