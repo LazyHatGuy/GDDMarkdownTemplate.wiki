@@ -52,6 +52,11 @@
 
 7. [Interface](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface)
     1. [Visual System](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#visual-system)
+        1. [HUD](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#hud)
+        2. [Menus](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#menus)
+        3. [Rendering System](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#rendering-system)
+        4. [Camera](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#camera)
+        5. [Lighting Models](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#lighting-models)
     2. [Control System](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#control-system)
     3. [Audio](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#audio)
     4. [Music](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/7.-Interface#music)
