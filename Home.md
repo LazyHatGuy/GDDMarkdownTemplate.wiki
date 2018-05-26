@@ -1,7 +1,7 @@
 Welcome to the GDDMarkdownTemplate wiki!
 
 # Game Design Doc Table of Contents
-1. [Copyright Information]()
+1. [Copyright Information](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/1.-Copyright-Information)
 2. [Version History]()
 3. [Game Overview]()
 
