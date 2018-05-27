@@ -12,6 +12,5 @@
 12. [Management](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management)
 13. [Appendices](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices)
 
-Large Headings
-
+#Large Headings
 3. [Game Overview](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/3.-Game-Overview-%5BLH%5D)
