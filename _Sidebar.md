@@ -14,3 +14,4 @@
 
 # Large Headings
 3. [Game Overview](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/3.-Game-Overview-%5BLH%5D)
+4. [Gameplay and Mechanics](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/4.-Gameplay-and-Mechanics-%5BLH%5D)
