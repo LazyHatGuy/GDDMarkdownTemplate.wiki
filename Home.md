@@ -130,3 +130,8 @@ Welcome to the GDDMarkdownTemplate wiki!
     5. [Equipment](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#equipment)
     6. [Cut scenes](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#cut-scenes)
     7. [Miscellaneous](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#miscellaneous)
+
+11. [Secondary Software](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software)
+    1. [Editor](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#editor)
+    2. [Installer](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#installer)
+    3. [Update Software](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#update-software)
