@@ -79,3 +79,17 @@
     4. [Game Engine](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#game-engine)
     5. [Network](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#network)
     6. [Scripting Language](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/9.-Technical#scripting-language)
+
+10. [Game Art](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art)
+    1. [Concept Art](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#concept-art)
+    2. [Style Guides](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#style-guides)
+    3. [Characters](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#characters)
+    4. [Environments](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#environments)
+    5. [Equipment](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#equipment)
+    6. [Cut scenes](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#cut-scenes)
+    7. [Miscellaneous](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/10.-Game-Art#miscellaneous)
+
+11. [Secondary Software](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software)
+    1. [Editor](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#editor)
+    2. [Installer](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#installer)
+    3. [Update Software](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#update-software)
