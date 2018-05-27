@@ -100,3 +100,10 @@
     3. [Risk Analysis](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#risk-analysis)
     4. [Localization Plan](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#localization-plan)
     5. [Test Plan](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#localization-plan)
+
+13. [Appendices](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices)
+    1. [Asset List](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices#asset-list)
+        1. [Art](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices#art)
+        2. [Sound](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices#sound)
+        3. [Music](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices#music)
+        4. [Voice](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/13.-Appendices#voice)
