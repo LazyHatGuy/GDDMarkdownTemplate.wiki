@@ -93,3 +93,10 @@
     1. [Editor](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#editor)
     2. [Installer](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#installer)
     3. [Update Software](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/11.-Secondary-Software#update-software)
+
+12. [Management](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management)
+    1. [Detailed Schedule](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#detailed-schedule)
+    2. [Budget](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#budget)
+    3. [Risk Analysis](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#risk-analysis)
+    4. [Localization Plan](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#localization-plan)
+    5. [Test Plan](https://github.com/TheLazyHatGuy/GDDMarkdownTemplate/wiki/12.-Management#localization-plan)
